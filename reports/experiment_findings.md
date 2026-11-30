@@ -81,6 +81,13 @@ The same five populations were run with random partners (no recommender),
 perfect matching on true opinions, and the predictive platform that matches on
 estimated opinions.
 
+![Experiment 1: opinion trajectories and prediction error for all three platforms](../figures/exp_baseline.png)
+
+*Figure 1. Mean opinion trajectories for men and women under random contact,
+perfect matching, and predictive matching; the fourth panel shows prediction
+error for the predictive platform. Shading indicates variation across five
+seeds.*
+
 | Platform | Mean men at T=10 | Mean women at T=10 | Opinion gap | Extremity | Positive opinions |
 |---|---:|---:|---:|---:|---:|
 | Random partners | +0.846 | +0.220 | 0.63 | 0.613 | 88% |
@@ -108,6 +115,13 @@ This experiment varied the activity gap rho from 1 to 3 and the pooling strength
 lambda from 0 to 20. Each cell compares the predictive platform with perfect
 matching on the same population; three runs were averaged per cell.
 
+![Experiment 2: opinion shifts across activity-gap and pooling settings](../figures/exp_unintentional_bias.png)
+
+*Figure 2. Difference in final group means between predictive and perfect
+matching. Positive values indicate movement toward the other group's starting
+side. Each heatmap has its own colour scale; compare values, not shades, across
+panels.*
+
 The predicted effect on women was not observed. Women's mean opinion stayed
 close to its perfect-matching outcome. The larger effect was on men: at the
 baseline rho = 2.4 and lambda = 5, men's final mean was about 0.21 closer to
@@ -128,12 +142,24 @@ The result depends on both ingredients: an activity gap and a platform that
 uses pooled estimates. The small number of runs means fine differences in the
 grid should be treated cautiously.
 
+| Sweep result | Women's pull toward men | Men's pull toward women |
+|---|---:|---:|
+| No pooling (lambda = 0) | Approximately 0 across activity gaps | Approximately 0 across activity gaps |
+| Baseline (rho = 2.4, lambda = 5) | Approximately 0 | Approximately +0.2 |
+| Strongest tested gap and pooling (rho = 3, lambda = 20) | At most about +0.06 | Up to about +0.3 |
+
 ### Experiment 3: deliberate steering
 
 The platform's estimates were nudged toward a positive target (+1), either for
 women only or for everyone. It changed whom agents met; it did not edit posts or
 opinions directly. Steering strength was kappa = 0.25 (weak) or 0.5 (strong),
 with three runs per condition.
+
+![Experiment 3: opinion trajectories and prediction errors under targeted and untargeted steering](../figures/exp_steering.png)
+
+*Figure 3. Mean opinions and prediction errors over time. Targeted steering
+changes women's trajectory; steering everyone produces a trajectory close to
+the no-steering baseline. Shading indicates variation across three runs.*
 
 | Condition | Women's final shift toward men | Result |
 |---|---:|---|
