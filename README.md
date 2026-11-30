@@ -9,6 +9,9 @@ Vania Halim (vhalim)
 
 **When Predictions Shape Preferences: self-fulfilling prophecies and gender bias in recommender systems**
 
+Read the [experiment report](reports/experiment_findings.md) or download the
+[PDF report](reports/experiment_findings.pdf).
+
 ## The idea
 
 A recommender has to guess what each user thinks, and then shows them content and people based on that guess. If the guess is worse for some users, and what people are shown changes what they think, then the guess can end up making itself true. Khosrowi et al. (2025) use gender as an example of this kind of self-fulfilling prediction.
